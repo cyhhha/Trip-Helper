@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>旅行助手</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel">
+        <header class="header">
+          <div>
+            <h1>旅行助手</h1>
+            <p>输入城市和需求，系统会查询天气并推荐合适的景点。</p>
+          </div>
+        </header>
+
+        <form id="travel-form" class="composer">
+          <textarea
+            id="prompt"
+            name="prompt"
+            rows="4"
+            placeholder="例如：请查询今天北京的天气，并根据天气推荐一个合适的旅游景点。"
+            required
+          ></textarea>
+          <button id="submit-btn" type="submit">生成建议</button>
+        </form>
+
+        <section class="result-section">
+          <div class="section-title">最终回答</div>
+          <div id="answer" class="answer empty">等待输入旅行请求。</div>
+        </section>
+
+        <section class="result-section">
+          <div class="section-title">执行过程</div>
+          <div id="steps" class="steps empty">暂无步骤。</div>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
